@@ -2,81 +2,88 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NaRa Café - Prototype</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NaRa Café Prototype</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f5f0e5;
-      color: #405b45;
-    }
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: #F5EBDD;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
 
-    header {
-      text-align: center;
-      padding: 24px 16px;
-    }
+/* Area HP */
+.phone {
+  height: min(88dvh, 820px);
+  width: auto;
+  aspect-ratio: 9 / 19.5;
+  max-width: calc(100vw - 24px);
+  background: #171717;
+  border: 5px solid #C84C58;
+  border-radius: 48px;
+  padding: 9px;
+  position: relative;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.18);
+  overflow: hidden;
+}
 
-    header h1 {
-      margin: 0 0 8px;
-      font-size: 28px;
-    }
+/* Layar HP */
+.screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 35px;
+  overflow: hidden;
+  background: #F5EBDD;
+}
 
-    header p {
-      color: #777;
-      margin: 0;
-    }
+/* Prototype Figma */
+.screen iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
 
-    .prototype {
-      width: 100%;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 10px 20px 30px;
-    }
+@media (max-width: 480px) {
+  .phone {
+    height: 85dvh;
+    max-width: calc(100vw - 20px);
+    border-radius: 38px;
+    border-width: 4px;
+    padding: 7px;
+  }
 
-    iframe {
-      width: 100%;
-      height: 80vh;
-      min-height: 600px;
-      border: 1px solid #ded7c8;
-      border-radius: 12px;
-      background: white;
-    }
-
-    footer {
-      text-align: center;
-      padding: 18px;
-      color: #777;
-      font-size: 13px;
-    }
-  </style>
+  .screen {
+    border-radius: 29px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>NaRa Café</h1>
-    <p>Bakery & Coffee — UI/UX Prototype</p>
-  </header>
+<div class="phone">
+  <div class="screen">
 
-  <main class="prototype">
-
-    <!-- Ganti URL di bawah dengan URL embed Figma -->
-    <iframe
-      src="https://embed.figma.com/proto/lig5EP9yGeSWUeJpXQ5HgR/Project-Nara-Cafe?node-id=2-2&p=f&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2&embed-host=share" allowfullscreen></iframe>"
+    <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" 
+      src="https://embed.figma.com/proto/lig5EP9yGeSWUeJpXQ5HgR/Project-Nara-Cafe?node-id=2-2&p=f&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2&embed-host=share"
+      allowfullscreen>
     </iframe>
 
-  </main>
-
-  <footer>
-    © 2026 NaRa Café | UI/UX Design Project
-  </footer>
+  </div>
+</div>
 
 </body>
 </html>
+
